@@ -16,16 +16,10 @@ Professional mock environment and testing utilities for MedICS extension develop
 
 ## Installation
 
-### From PyPI (when published)
-```bash
-pip install medics-dev-tools
-```
 
-### From Source
+### From GitHub
 ```bash
-git clone https://github.com/medics-dev/medics-dev-tools.git
-cd medics-dev-tools
-pip install -e .
+pip install git+https://github.com/medics-dev/medics-dev-tools.git
 ```
 
 ## Quick Start
@@ -217,3 +211,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ---
 
 **Made with ❤️ for MedICS extension developers**
+
