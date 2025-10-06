@@ -1,0 +1,6 @@
+# medics-dev-tools
+
+include README.md
+include LICENSE
+include requirements.txt
+recursive-include medics_dev_tools *.py
